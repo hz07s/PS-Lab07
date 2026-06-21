@@ -1,0 +1,36 @@
+# Bytecode
+__pycache__/
+*.pyc
+*.pyo
+
+# Cobertura y tests
+.coverage
+.coverage.*
+htmlcov/
+.pytest_cache/
+
+# Entorno virtual
+venv/
+.venv/
+env/
+
+# Archivos de datos (si no deben subirse)
+*.xlsx
+*.xls
+*.csv
+*.db
+*.sqlite3
+
+# Archivos de logs
+*.log
+
+# Archivos de editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Build
+build/
+dist/
+*.egg-info/
